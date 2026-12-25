@@ -1074,7 +1074,7 @@ function startImport(addr){const d=loadD(),tr=Object.values(d.T).flat(),N=tr.len
 $('#obf').addEventListener('submit',e=>{e.preventDefault();const a=e.target.a.value.trim();if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a)){toast('Это не похоже на адрес Solana. Скопируй его из кошелька целиком.');e.target.a.focus();return}wallet=a;store.set('wallet',a);head();startImport(a)});
 $('#obh').onclick=e=>{const o=$('#obhp').hidden;$('#obhp').hidden=!o;e.currentTarget.setAttribute('aria-expanded',o)};
 $('#obd').onclick=()=>{enter('demo');toast('Это пример на выдуманных цифрах. Подключи кошелёк, и тут будут твои сделки.')};
-$('#dbn').style.display='none';$('#dbc').onclick=()=>{try{top.location.href='../cabinet.html#journal'}catch(e){location.href='../cabinet.html#journal'}};
+$('#dbn').style.display='none';$('#dbc').onclick=()=>{try{top.location.href='https://otrebyy-eng.github.io/onchain/cabinet.html#journal'}catch(e){location.href='https://otrebyy-eng.github.io/onchain/cabinet.html#journal'}};
 document.body.classList.toggle('isnew',ST==='new');
 
 /* render */
